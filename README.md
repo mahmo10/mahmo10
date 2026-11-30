@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mahmoud</h1>
 <h3 align="center">A passionate backend developer from Saudi</h3>
 
-- 🌱 I’m currently learning **.Net C#**
+- 🌱 I’m currently learning **C# .Net**
 
 - 📫 How to reach me **abo7ier@gmail.com**
 
