@@ -1,4 +1,4 @@
-# مرحباً بك في ملفي الشخصي المطور 👋
+# Welcome to my profile👋
 
 ### 🛠️ التقنيات والمهارات
 ![SQL Server](https://shields.io) 
